@@ -1,0 +1,22 @@
+[
+  {"id":"T01","text":"S DO SENNA","progress":0.07275390625,"offsetX":-81,"offsetY":-35,"priority":3},
+  {"id":"T02","text":"","progress":0.09619140625,"offsetX":74,"offsetY":-23,"priority":3},
+  {"id":"T03","text":"CURVA DO SOL","progress":0.13916015625,"offsetX":-84,"offsetY":28,"priority":3},
+  {"id":"T04","text":"DESCIDA DO LAGO","progress":0.3203125,"offsetX":-46,"offsetY":54,"priority":3},
+  {"id":"T05","text":"","progress":0.3642578125,"offsetX":68,"offsetY":-24,"priority":3},
+  {"id":"T06","text":"FERRADURA","progress":0.46337890625,"offsetX":-71,"offsetY":-15,"priority":3},
+  {"id":"T07","text":"","progress":0.49267578125,"offsetX":71,"offsetY":33,"priority":3},
+  {"id":"T08","text":"LARANJINHA","progress":0.53662109375,"offsetX":61,"offsetY":-15,"priority":3},
+  {"id":"T09","text":"PINHEIRINHO","progress":0.56884765625,"offsetX":-68,"offsetY":51,"priority":3},
+  {"id":"T10","text":"BICO DE PATO","progress":0.63623046875,"offsetX":22,"offsetY":81,"priority":3},
+  {"id":"T11","text":"MERGULHO","progress":0.6826171875,"offsetX":156,"offsetY":-31,"priority":3},
+  {"id":"T12","text":"JUNÇÃO","progress":0.74853515625,"offsetX":58,"offsetY":61,"priority":3},
+  {"id":"T13","text":"CAFÉ","progress":0.783203125,"offsetX":-80,"offsetY":14,"priority":3},
+  {"id":"T14","text":"","progress":0.83984375,"offsetX":70,"offsetY":-37,"priority":3},
+  {"id":"T15","text":"","progress":0.92724609375,"offsetX":-18,"offsetY":39,"priority":3},
+  {"id":"START","text":"START / FINISH","progress":0,"offsetX":-47,"offsetY":-131,"priority":2},
+  {"id":"PITS","text":"PIT LANE","progress":0.021484375,"offsetX":73,"offsetY":109,"priority":1},
+  {"id":"BACK","text":"RETA OPOSTA","progress":0.22265625,"offsetX":55,"offsetY":-71,"priority":1},
+  {"id":"S2","text":"S1 / S2","progress":0.28857421875,"offsetX":44,"offsetY":-50,"priority":2},
+  {"id":"S3","text":"S2 / S3","progress":0.7216796875,"offsetX":-53,"offsetY":42,"priority":2}
+]

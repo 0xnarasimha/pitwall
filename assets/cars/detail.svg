@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 380 164" width="380" height="164">
+  <defs>
+    <g id="tyre" stroke-linejoin="round">
+      <rect x="-24" y="-15" width="48" height="30" rx="6" fill="#101010" stroke="#e8e8e8" stroke-width="2.2"/>
+      <path d="M-21 -10H21M-21 10H21M-22 -7H22M-22 7H22" fill="none" stroke="#888" stroke-width="1.25"/>
+      <path d="M-19 -2H19M-19 2H19" stroke="#444" stroke-width="1.4"/>
+      <path d="M-17 -14H16M-17 14H16" stroke="#fff" stroke-width="1.8"/>
+    </g>
+    <g id="quarter" stroke-linejoin="round">
+      <!-- Suspension, floor edge and cooling duct. Centre line is y=82. -->
+      <path d="M52 29L31 75M61 30L112 72M60 28L74 73M285 30L237 76M293 30L272 76M296 30L319 79" fill="none" stroke="#c1c1c1" stroke-width="3.5"/>
+      <path d="M46 35L80 61M290 29L259 73M295 29L309 73" stroke="white" stroke-width="1.4"/>
+      <path d="M53 22H64V44H51ZM279 23H295V44H279Z" fill="#252525" stroke="#aaa" stroke-width="1.7"/>
+      <path d="M82 81L85 56L103 49L109 39L194 37L208 43L222 60L237 68L236 82Z" fill="#222" stroke="#ccc" stroke-width="2"/>
+      <path d="M96 60L120 43L188 41L204 46L214 57L190 54L127 55Z" fill="#999"/>
+      <path d="M100 48L106 43H176M113 46L133 46M115 50L170 50" fill="none" stroke="#fff" stroke-width="1.6"/>
+      <path d="M88 76C113 68 126 50 164 47L189 46Q210 48 209 62L202 77Z" fill="#eee" stroke="#050505" stroke-width="2.2"/>
+      <path d="M110 71Q143 53 182 51L199 53L190 64L139 68Z" fill="#383838"/>
+      <path d="M131 63L174 54M145 64L183 56M158 64L185 59" fill="none" stroke="#ccc" stroke-width="1.5"/>
+      <path d="M194 50L205 56L201 65L191 61Z" fill="#050505"/>
+      <path d="M208 63L218 42L230 41V46L220 47L215 66Z" fill="#ccc" stroke="#111" stroke-width="1.8"/>
+      <!-- Main wing, flap cascade and tip fence. -->
+      <path d="M373 82L366 59Q358 22 341 9L321 8L328 42L338 68L348 82Z" fill="#e5e5e5" stroke="#1a1a1a" stroke-width="2"/>
+      <path d="M368 80Q363 42 341 14M360 78Q355 39 334 13M351 76Q345 42 328 14M344 74L324 24" stroke="#171717" stroke-width="3" fill="none"/>
+      <path d="M326 26L347 22L350 27L328 32M336 57L360 51" fill="none" stroke="#aaa" stroke-width="2"/>
+      <path d="M316 6H350L355 11L319 13Z" fill="#fff" stroke="#151515" stroke-width="1.5"/>
+      <use xlink:href="#tyre" transform="translate(57 21) scale(1.08 1.15)"/>
+      <use xlink:href="#tyre" transform="translate(288 21)"/>
+    </g>
+  </defs>
+  <use xlink:href="#quarter"/>
+  <use xlink:href="#quarter" transform="translate(0 164) scale(1 -1)"/>
+  <g stroke-linejoin="round">
+    <path d="M7 38H32L36 61V103L32 126H7Z" stroke="#ddd" fill="#171717" stroke-width="2"/>
+    <path d="M14 39V125M19 39V125M27 39V125" stroke="#ddd" stroke-width="2"/>
+    <path d="M4 36H35V42H4ZM4 122H35V128H4Z" fill="#fff"/>
+    <path d="M29 68L62 71L115 60L159 59L204 65L251 72L342 75L367 79L372 82L367 85L342 89L251 92L204 99L159 105L115 104L62 93L29 96Z" fill="#fafafa" stroke="#0b0b0b" stroke-width="2.2"/>
+    <path d="M38 82L122 69L166 68L174 82L166 96L122 95Z" fill="#282828"/>
+    <path d="M60 82L148 75L161 82L148 89Z" fill="#aaa"/>
+    <path d="M13 82H153M240 82H363" stroke="#666" stroke-width="1.6"/>
+    <path d="M165 82Q166 60 193 63Q220 65 235 82Q220 99 193 101Q166 104 165 82Z" stroke="#eee" fill="#0b0b0b" stroke-width="3"/>
+    <circle cx="189" cy="82" r="11" fill="#cfcfcf"/>
+    <path d="M192 74Q197 82 192 90" fill="none" stroke="#141414" stroke-width="4"/>
+    <path d="M189 64Q212 63 220 82Q212 101 189 100M219 82H238" fill="none" stroke="white" stroke-width="4.5"/>
+    <path d="M252 74L304 77M252 90L304 87" stroke="#111" stroke-width="2"/>
+    <path d="M308 76L320 88M315 76L327 88M322 76L334 88" stroke="#333" stroke-width="3"/>
+  </g>
+</svg>

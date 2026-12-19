@@ -1,0 +1,6 @@
+# Preserve the pinned upstream files byte for byte (see SOURCES.md).
+assets/circuits/interlagos/source.geojson -text whitespace=-blank-at-eol
+assets/circuits/interlagos/LICENSE.md -text
+
+# Collapse the generated track samples in GitHub diffs.
+assets/circuits/interlagos/centerline.json linguist-generated=true

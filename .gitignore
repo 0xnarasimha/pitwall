@@ -1,0 +1,15 @@
+# Local captures and geometry guides
+/review/
+
+# Intermediate circuit layers. The launcher loads the rendered site.png.
+/assets/circuits/interlagos/*.svg
+
+# Local tools
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.qmlc
+*.jsc
+*~
+.DS_Store
